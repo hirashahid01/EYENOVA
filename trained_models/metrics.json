@@ -1,0 +1,2142 @@
+{
+  "trained_on": "2026-12-30",
+  "sklearn": "1.10.0",
+  "refraction": {
+    "train": {
+      "eyes": 7749,
+      "people": 3913,
+      "years": "2005-06"
+    },
+    "test": {
+      "eyes": 7100,
+      "people": 3595,
+      "years": "2007-08"
+    },
+    "charts": {
+      "by_eyesight": [
+        {
+          "eyesight": "20/20",
+          "eyes": 3602,
+          "short_sight": 0.01,
+          "astigmatism": 0.082
+        },
+        {
+          "eyesight": "20/25",
+          "eyes": 1746,
+          "short_sight": 0.037,
+          "astigmatism": 0.238
+        },
+        {
+          "eyesight": "20/30",
+          "eyes": 678,
+          "short_sight": 0.106,
+          "astigmatism": 0.313
+        },
+        {
+          "eyesight": "20/40",
+          "eyes": 317,
+          "short_sight": 0.189,
+          "astigmatism": 0.407
+        },
+        {
+          "eyesight": "20/50",
+          "eyes": 822,
+          "short_sight": 0.355,
+          "astigmatism": 0.386
+        },
+        {
+          "eyesight": "20/60",
+          "eyes": 126,
+          "short_sight": 0.476,
+          "astigmatism": 0.492
+        },
+        {
+          "eyesight": "20/80",
+          "eyes": 170,
+          "short_sight": 0.647,
+          "astigmatism": 0.394
+        },
+        {
+          "eyesight": "20/200",
+          "eyes": 238,
+          "short_sight": 0.744,
+          "astigmatism": 0.387
+        },
+        {
+          "eyesight": "worse",
+          "eyes": 50,
+          "short_sight": 0.68,
+          "astigmatism": 0.76
+        }
+      ],
+      "ages": [
+        {
+          "age": "12-19",
+          "set": "Training",
+          "people": 1606
+        },
+        {
+          "age": "20-29",
+          "set": "Training",
+          "people": 676
+        },
+        {
+          "age": "30-39",
+          "set": "Training",
+          "people": 494
+        },
+        {
+          "age": "40-49",
+          "set": "Training",
+          "people": 489
+        },
+        {
+          "age": "50-59",
+          "set": "Training",
+          "people": 268
+        },
+        {
+          "age": "60-69",
+          "set": "Training",
+          "people": 231
+        },
+        {
+          "age": "70-85",
+          "set": "Training",
+          "people": 149
+        },
+        {
+          "age": "12-19",
+          "set": "Test",
+          "people": 874
+        },
+        {
+          "age": "20-29",
+          "set": "Test",
+          "people": 570
+        },
+        {
+          "age": "30-39",
+          "set": "Test",
+          "people": 629
+        },
+        {
+          "age": "40-49",
+          "set": "Test",
+          "people": 575
+        },
+        {
+          "age": "50-59",
+          "set": "Test",
+          "people": 426
+        },
+        {
+          "age": "60-69",
+          "set": "Test",
+          "people": 347
+        },
+        {
+          "age": "70-85",
+          "set": "Test",
+          "people": 174
+        }
+      ],
+      "power": [
+        {
+          "power": -6.0,
+          "eyes": 20
+        },
+        {
+          "power": -5.5,
+          "eyes": 2
+        },
+        {
+          "power": -5.0,
+          "eyes": 6
+        },
+        {
+          "power": -4.5,
+          "eyes": 5
+        },
+        {
+          "power": -4.0,
+          "eyes": 21
+        },
+        {
+          "power": -3.5,
+          "eyes": 23
+        },
+        {
+          "power": -3.0,
+          "eyes": 39
+        },
+        {
+          "power": -2.5,
+          "eyes": 61
+        },
+        {
+          "power": -2.0,
+          "eyes": 137
+        },
+        {
+          "power": -1.5,
+          "eyes": 231
+        },
+        {
+          "power": -1.0,
+          "eyes": 591
+        },
+        {
+          "power": -0.5,
+          "eyes": 1437
+        },
+        {
+          "power": 0.0,
+          "eyes": 2681
+        },
+        {
+          "power": 0.5,
+          "eyes": 1661
+        },
+        {
+          "power": 1.0,
+          "eyes": 501
+        },
+        {
+          "power": 1.5,
+          "eyes": 175
+        },
+        {
+          "power": 2.0,
+          "eyes": 67
+        },
+        {
+          "power": 2.5,
+          "eyes": 36
+        },
+        {
+          "power": 3.0,
+          "eyes": 55
+        }
+      ],
+      "grid": [
+        {
+          "eyesight": "20/20",
+          "age": 12,
+          "chance": 0.012
+        },
+        {
+          "eyesight": "20/20",
+          "age": 16,
+          "chance": 0.006
+        },
+        {
+          "eyesight": "20/20",
+          "age": 20,
+          "chance": 0.004
+        },
+        {
+          "eyesight": "20/20",
+          "age": 24,
+          "chance": 0.005
+        },
+        {
+          "eyesight": "20/20",
+          "age": 28,
+          "chance": 0.007
+        },
+        {
+          "eyesight": "20/20",
+          "age": 32,
+          "chance": 0.007
+        },
+        {
+          "eyesight": "20/20",
+          "age": 36,
+          "chance": 0.005
+        },
+        {
+          "eyesight": "20/20",
+          "age": 40,
+          "chance": 0.005
+        },
+        {
+          "eyesight": "20/20",
+          "age": 44,
+          "chance": 0.005
+        },
+        {
+          "eyesight": "20/20",
+          "age": 48,
+          "chance": 0.006
+        },
+        {
+          "eyesight": "20/20",
+          "age": 52,
+          "chance": 0.007
+        },
+        {
+          "eyesight": "20/20",
+          "age": 56,
+          "chance": 0.01
+        },
+        {
+          "eyesight": "20/20",
+          "age": 60,
+          "chance": 0.013
+        },
+        {
+          "eyesight": "20/20",
+          "age": 64,
+          "chance": 0.012
+        },
+        {
+          "eyesight": "20/20",
+          "age": 68,
+          "chance": 0.013
+        },
+        {
+          "eyesight": "20/20",
+          "age": 72,
+          "chance": 0.019
+        },
+        {
+          "eyesight": "20/20",
+          "age": 76,
+          "chance": 0.03
+        },
+        {
+          "eyesight": "20/20",
+          "age": 80,
+          "chance": 0.033
+        },
+        {
+          "eyesight": "20/25",
+          "age": 12,
+          "chance": 0.024
+        },
+        {
+          "eyesight": "20/25",
+          "age": 16,
+          "chance": 0.027
+        },
+        {
+          "eyesight": "20/25",
+          "age": 20,
+          "chance": 0.036
+        },
+        {
+          "eyesight": "20/25",
+          "age": 24,
+          "chance": 0.034
+        },
+        {
+          "eyesight": "20/25",
+          "age": 28,
+          "chance": 0.033
+        },
+        {
+          "eyesight": "20/25",
+          "age": 32,
+          "chance": 0.034
+        },
+        {
+          "eyesight": "20/25",
+          "age": 36,
+          "chance": 0.034
+        },
+        {
+          "eyesight": "20/25",
+          "age": 40,
+          "chance": 0.03
+        },
+        {
+          "eyesight": "20/25",
+          "age": 44,
+          "chance": 0.031
+        },
+        {
+          "eyesight": "20/25",
+          "age": 48,
+          "chance": 0.031
+        },
+        {
+          "eyesight": "20/25",
+          "age": 52,
+          "chance": 0.03
+        },
+        {
+          "eyesight": "20/25",
+          "age": 56,
+          "chance": 0.03
+        },
+        {
+          "eyesight": "20/25",
+          "age": 60,
+          "chance": 0.033
+        },
+        {
+          "eyesight": "20/25",
+          "age": 64,
+          "chance": 0.033
+        },
+        {
+          "eyesight": "20/25",
+          "age": 68,
+          "chance": 0.034
+        },
+        {
+          "eyesight": "20/25",
+          "age": 72,
+          "chance": 0.039
+        },
+        {
+          "eyesight": "20/25",
+          "age": 76,
+          "chance": 0.056
+        },
+        {
+          "eyesight": "20/25",
+          "age": 80,
+          "chance": 0.06
+        },
+        {
+          "eyesight": "20/30",
+          "age": 12,
+          "chance": 0.115
+        },
+        {
+          "eyesight": "20/30",
+          "age": 16,
+          "chance": 0.102
+        },
+        {
+          "eyesight": "20/30",
+          "age": 20,
+          "chance": 0.108
+        },
+        {
+          "eyesight": "20/30",
+          "age": 24,
+          "chance": 0.11
+        },
+        {
+          "eyesight": "20/30",
+          "age": 28,
+          "chance": 0.106
+        },
+        {
+          "eyesight": "20/30",
+          "age": 32,
+          "chance": 0.1
+        },
+        {
+          "eyesight": "20/30",
+          "age": 36,
+          "chance": 0.096
+        },
+        {
+          "eyesight": "20/30",
+          "age": 40,
+          "chance": 0.096
+        },
+        {
+          "eyesight": "20/30",
+          "age": 44,
+          "chance": 0.1
+        },
+        {
+          "eyesight": "20/30",
+          "age": 48,
+          "chance": 0.08
+        },
+        {
+          "eyesight": "20/30",
+          "age": 52,
+          "chance": 0.06
+        },
+        {
+          "eyesight": "20/30",
+          "age": 56,
+          "chance": 0.056
+        },
+        {
+          "eyesight": "20/30",
+          "age": 60,
+          "chance": 0.056
+        },
+        {
+          "eyesight": "20/30",
+          "age": 64,
+          "chance": 0.066
+        },
+        {
+          "eyesight": "20/30",
+          "age": 68,
+          "chance": 0.058
+        },
+        {
+          "eyesight": "20/30",
+          "age": 72,
+          "chance": 0.059
+        },
+        {
+          "eyesight": "20/30",
+          "age": 76,
+          "chance": 0.058
+        },
+        {
+          "eyesight": "20/30",
+          "age": 80,
+          "chance": 0.06
+        },
+        {
+          "eyesight": "20/40",
+          "age": 12,
+          "chance": 0.186
+        },
+        {
+          "eyesight": "20/40",
+          "age": 16,
+          "chance": 0.167
+        },
+        {
+          "eyesight": "20/40",
+          "age": 20,
+          "chance": 0.158
+        },
+        {
+          "eyesight": "20/40",
+          "age": 24,
+          "chance": 0.16
+        },
+        {
+          "eyesight": "20/40",
+          "age": 28,
+          "chance": 0.164
+        },
+        {
+          "eyesight": "20/40",
+          "age": 32,
+          "chance": 0.157
+        },
+        {
+          "eyesight": "20/40",
+          "age": 36,
+          "chance": 0.151
+        },
+        {
+          "eyesight": "20/40",
+          "age": 40,
+          "chance": 0.152
+        },
+        {
+          "eyesight": "20/40",
+          "age": 44,
+          "chance": 0.158
+        },
+        {
+          "eyesight": "20/40",
+          "age": 48,
+          "chance": 0.133
+        },
+        {
+          "eyesight": "20/40",
+          "age": 52,
+          "chance": 0.111
+        },
+        {
+          "eyesight": "20/40",
+          "age": 56,
+          "chance": 0.106
+        },
+        {
+          "eyesight": "20/40",
+          "age": 60,
+          "chance": 0.109
+        },
+        {
+          "eyesight": "20/40",
+          "age": 64,
+          "chance": 0.115
+        },
+        {
+          "eyesight": "20/40",
+          "age": 68,
+          "chance": 0.11
+        },
+        {
+          "eyesight": "20/40",
+          "age": 72,
+          "chance": 0.108
+        },
+        {
+          "eyesight": "20/40",
+          "age": 76,
+          "chance": 0.109
+        },
+        {
+          "eyesight": "20/40",
+          "age": 80,
+          "chance": 0.112
+        },
+        {
+          "eyesight": "20/50",
+          "age": 12,
+          "chance": 0.473
+        },
+        {
+          "eyesight": "20/50",
+          "age": 16,
+          "chance": 0.443
+        },
+        {
+          "eyesight": "20/50",
+          "age": 20,
+          "chance": 0.494
+        },
+        {
+          "eyesight": "20/50",
+          "age": 24,
+          "chance": 0.473
+        },
+        {
+          "eyesight": "20/50",
+          "age": 28,
+          "chance": 0.448
+        },
+        {
+          "eyesight": "20/50",
+          "age": 32,
+          "chance": 0.431
+        },
+        {
+          "eyesight": "20/50",
+          "age": 36,
+          "chance": 0.42
+        },
+        {
+          "eyesight": "20/50",
+          "age": 40,
+          "chance": 0.396
+        },
+        {
+          "eyesight": "20/50",
+          "age": 44,
+          "chance": 0.4
+        },
+        {
+          "eyesight": "20/50",
+          "age": 48,
+          "chance": 0.337
+        },
+        {
+          "eyesight": "20/50",
+          "age": 52,
+          "chance": 0.323
+        },
+        {
+          "eyesight": "20/50",
+          "age": 56,
+          "chance": 0.18
+        },
+        {
+          "eyesight": "20/50",
+          "age": 60,
+          "chance": 0.177
+        },
+        {
+          "eyesight": "20/50",
+          "age": 64,
+          "chance": 0.177
+        },
+        {
+          "eyesight": "20/50",
+          "age": 68,
+          "chance": 0.191
+        },
+        {
+          "eyesight": "20/50",
+          "age": 72,
+          "chance": 0.189
+        },
+        {
+          "eyesight": "20/50",
+          "age": 76,
+          "chance": 0.199
+        },
+        {
+          "eyesight": "20/50",
+          "age": 80,
+          "chance": 0.201
+        },
+        {
+          "eyesight": "20/60",
+          "age": 12,
+          "chance": 0.558
+        },
+        {
+          "eyesight": "20/60",
+          "age": 16,
+          "chance": 0.519
+        },
+        {
+          "eyesight": "20/60",
+          "age": 20,
+          "chance": 0.537
+        },
+        {
+          "eyesight": "20/60",
+          "age": 24,
+          "chance": 0.525
+        },
+        {
+          "eyesight": "20/60",
+          "age": 28,
+          "chance": 0.503
+        },
+        {
+          "eyesight": "20/60",
+          "age": 32,
+          "chance": 0.51
+        },
+        {
+          "eyesight": "20/60",
+          "age": 36,
+          "chance": 0.498
+        },
+        {
+          "eyesight": "20/60",
+          "age": 40,
+          "chance": 0.482
+        },
+        {
+          "eyesight": "20/60",
+          "age": 44,
+          "chance": 0.486
+        },
+        {
+          "eyesight": "20/60",
+          "age": 48,
+          "chance": 0.441
+        },
+        {
+          "eyesight": "20/60",
+          "age": 52,
+          "chance": 0.43
+        },
+        {
+          "eyesight": "20/60",
+          "age": 56,
+          "chance": 0.302
+        },
+        {
+          "eyesight": "20/60",
+          "age": 60,
+          "chance": 0.294
+        },
+        {
+          "eyesight": "20/60",
+          "age": 64,
+          "chance": 0.302
+        },
+        {
+          "eyesight": "20/60",
+          "age": 68,
+          "chance": 0.325
+        },
+        {
+          "eyesight": "20/60",
+          "age": 72,
+          "chance": 0.326
+        },
+        {
+          "eyesight": "20/60",
+          "age": 76,
+          "chance": 0.336
+        },
+        {
+          "eyesight": "20/60",
+          "age": 80,
+          "chance": 0.353
+        },
+        {
+          "eyesight": "20/80",
+          "age": 12,
+          "chance": 0.74
+        },
+        {
+          "eyesight": "20/80",
+          "age": 16,
+          "chance": 0.728
+        },
+        {
+          "eyesight": "20/80",
+          "age": 20,
+          "chance": 0.703
+        },
+        {
+          "eyesight": "20/80",
+          "age": 24,
+          "chance": 0.692
+        },
+        {
+          "eyesight": "20/80",
+          "age": 28,
+          "chance": 0.68
+        },
+        {
+          "eyesight": "20/80",
+          "age": 32,
+          "chance": 0.708
+        },
+        {
+          "eyesight": "20/80",
+          "age": 36,
+          "chance": 0.682
+        },
+        {
+          "eyesight": "20/80",
+          "age": 40,
+          "chance": 0.625
+        },
+        {
+          "eyesight": "20/80",
+          "age": 44,
+          "chance": 0.627
+        },
+        {
+          "eyesight": "20/80",
+          "age": 48,
+          "chance": 0.514
+        },
+        {
+          "eyesight": "20/80",
+          "age": 52,
+          "chance": 0.502
+        },
+        {
+          "eyesight": "20/80",
+          "age": 56,
+          "chance": 0.404
+        },
+        {
+          "eyesight": "20/80",
+          "age": 60,
+          "chance": 0.399
+        },
+        {
+          "eyesight": "20/80",
+          "age": 64,
+          "chance": 0.409
+        },
+        {
+          "eyesight": "20/80",
+          "age": 68,
+          "chance": 0.444
+        },
+        {
+          "eyesight": "20/80",
+          "age": 72,
+          "chance": 0.451
+        },
+        {
+          "eyesight": "20/80",
+          "age": 76,
+          "chance": 0.453
+        },
+        {
+          "eyesight": "20/80",
+          "age": 80,
+          "chance": 0.464
+        },
+        {
+          "eyesight": "20/200",
+          "age": 12,
+          "chance": 0.85
+        },
+        {
+          "eyesight": "20/200",
+          "age": 16,
+          "chance": 0.833
+        },
+        {
+          "eyesight": "20/200",
+          "age": 20,
+          "chance": 0.792
+        },
+        {
+          "eyesight": "20/200",
+          "age": 24,
+          "chance": 0.781
+        },
+        {
+          "eyesight": "20/200",
+          "age": 28,
+          "chance": 0.78
+        },
+        {
+          "eyesight": "20/200",
+          "age": 32,
+          "chance": 0.795
+        },
+        {
+          "eyesight": "20/200",
+          "age": 36,
+          "chance": 0.781
+        },
+        {
+          "eyesight": "20/200",
+          "age": 40,
+          "chance": 0.735
+        },
+        {
+          "eyesight": "20/200",
+          "age": 44,
+          "chance": 0.732
+        },
+        {
+          "eyesight": "20/200",
+          "age": 48,
+          "chance": 0.608
+        },
+        {
+          "eyesight": "20/200",
+          "age": 52,
+          "chance": 0.591
+        },
+        {
+          "eyesight": "20/200",
+          "age": 56,
+          "chance": 0.51
+        },
+        {
+          "eyesight": "20/200",
+          "age": 60,
+          "chance": 0.503
+        },
+        {
+          "eyesight": "20/200",
+          "age": 64,
+          "chance": 0.513
+        },
+        {
+          "eyesight": "20/200",
+          "age": 68,
+          "chance": 0.537
+        },
+        {
+          "eyesight": "20/200",
+          "age": 72,
+          "chance": 0.547
+        },
+        {
+          "eyesight": "20/200",
+          "age": 76,
+          "chance": 0.553
+        },
+        {
+          "eyesight": "20/200",
+          "age": 80,
+          "chance": 0.56
+        },
+        {
+          "eyesight": "worse",
+          "age": 12,
+          "chance": 0.842
+        },
+        {
+          "eyesight": "worse",
+          "age": 16,
+          "chance": 0.827
+        },
+        {
+          "eyesight": "worse",
+          "age": 20,
+          "chance": 0.786
+        },
+        {
+          "eyesight": "worse",
+          "age": 24,
+          "chance": 0.772
+        },
+        {
+          "eyesight": "worse",
+          "age": 28,
+          "chance": 0.771
+        },
+        {
+          "eyesight": "worse",
+          "age": 32,
+          "chance": 0.785
+        },
+        {
+          "eyesight": "worse",
+          "age": 36,
+          "chance": 0.773
+        },
+        {
+          "eyesight": "worse",
+          "age": 40,
+          "chance": 0.732
+        },
+        {
+          "eyesight": "worse",
+          "age": 44,
+          "chance": 0.73
+        },
+        {
+          "eyesight": "worse",
+          "age": 48,
+          "chance": 0.62
+        },
+        {
+          "eyesight": "worse",
+          "age": 52,
+          "chance": 0.603
+        },
+        {
+          "eyesight": "worse",
+          "age": 56,
+          "chance": 0.525
+        },
+        {
+          "eyesight": "worse",
+          "age": 60,
+          "chance": 0.517
+        },
+        {
+          "eyesight": "worse",
+          "age": 64,
+          "chance": 0.525
+        },
+        {
+          "eyesight": "worse",
+          "age": 68,
+          "chance": 0.549
+        },
+        {
+          "eyesight": "worse",
+          "age": 72,
+          "chance": 0.559
+        },
+        {
+          "eyesight": "worse",
+          "age": 76,
+          "chance": 0.564
+        },
+        {
+          "eyesight": "worse",
+          "age": 80,
+          "chance": 0.571
+        }
+      ]
+    },
+    "myopia": {
+      "algorithm": "Random forest",
+      "threshold": 0.182,
+      "positives_train": 0.117,
+      "positives_test": 0.105,
+      "cv": {
+        "Baseline (always the most common answer)": {
+          "roc_auc": 0.472,
+          "average_precision": 0.11
+        },
+        "Logistic regression": {
+          "roc_auc": 0.907,
+          "average_precision": 0.632
+        },
+        "Decision tree": {
+          "roc_auc": 0.901,
+          "average_precision": 0.605
+        },
+        "Random forest": {
+          "roc_auc": 0.912,
+          "average_precision": 0.632
+        },
+        "Gradient boosting": {
+          "roc_auc": 0.909,
+          "average_precision": 0.632
+        },
+        "Neural network": {
+          "roc_auc": 0.908,
+          "average_precision": 0.625
+        }
+      },
+      "test": {
+        "roc_auc": 0.91,
+        "average_precision": 0.613,
+        "accuracy": 0.861,
+        "precision": 0.415,
+        "recall": 0.796,
+        "specificity": 0.868,
+        "f1": 0.546,
+        "brier": 0.06,
+        "confusion": [
+          5517,
+          837,
+          152,
+          594
+        ]
+      },
+      "test_only_eyesight_and_age": {
+        "roc_auc": 0.897,
+        "average_precision": 0.539,
+        "accuracy": 0.876,
+        "precision": 0.447,
+        "recall": 0.759,
+        "specificity": 0.89,
+        "f1": 0.563,
+        "brier": 0.064,
+        "confusion": [
+          5655,
+          699,
+          180,
+          566
+        ]
+      },
+      "baseline_test": {
+        "roc_auc": 0.5,
+        "average_precision": 0.105,
+        "accuracy": 0.895,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "brier": 0.094,
+        "confusion": [
+          6354,
+          0,
+          746,
+          0
+        ]
+      },
+      "calibration": [
+        {
+          "predicted": 0.026,
+          "actual": 0.018,
+          "eyes": 5065
+        },
+        {
+          "predicted": 0.139,
+          "actual": 0.096,
+          "eyes": 679
+        },
+        {
+          "predicted": 0.246,
+          "actual": 0.182,
+          "eyes": 369
+        },
+        {
+          "predicted": 0.355,
+          "actual": 0.344,
+          "eyes": 218
+        },
+        {
+          "predicted": 0.446,
+          "actual": 0.454,
+          "eyes": 304
+        },
+        {
+          "predicted": 0.539,
+          "actual": 0.543,
+          "eyes": 151
+        },
+        {
+          "predicted": 0.643,
+          "actual": 0.599,
+          "eyes": 147
+        },
+        {
+          "predicted": 0.754,
+          "actual": 0.762,
+          "eyes": 105
+        },
+        {
+          "predicted": 0.837,
+          "actual": 0.952,
+          "eyes": 62
+        }
+      ],
+      "importance": [
+        {
+          "feature": "Eyesight of this eye (logMAR)",
+          "importance": 0.1449
+        },
+        {
+          "feature": "Eyesight of the other eye (logMAR)",
+          "importance": 0.0189
+        },
+        {
+          "feature": "Uses distance glasses",
+          "importance": 0.0095
+        },
+        {
+          "feature": "Age",
+          "importance": 0.0048
+        },
+        {
+          "feature": "Sex",
+          "importance": 0.0038
+        },
+        {
+          "feature": "Diabetes",
+          "importance": 0.0022
+        }
+      ],
+      "roc": [
+        {
+          "false_alarms": 0.0,
+          "found": 0.0
+        },
+        {
+          "false_alarms": 0.0028,
+          "found": 0.118
+        },
+        {
+          "false_alarms": 0.0055,
+          "found": 0.2091
+        },
+        {
+          "false_alarms": 0.0109,
+          "found": 0.2601
+        },
+        {
+          "false_alarms": 0.0153,
+          "found": 0.3298
+        },
+        {
+          "false_alarms": 0.0241,
+          "found": 0.4088
+        },
+        {
+          "false_alarms": 0.0302,
+          "found": 0.4665
+        },
+        {
+          "false_alarms": 0.0376,
+          "found": 0.5228
+        },
+        {
+          "false_alarms": 0.0471,
+          "found": 0.5724
+        },
+        {
+          "false_alarms": 0.0543,
+          "found": 0.6233
+        },
+        {
+          "false_alarms": 0.0617,
+          "found": 0.6635
+        },
+        {
+          "false_alarms": 0.0722,
+          "found": 0.693
+        },
+        {
+          "false_alarms": 0.0815,
+          "found": 0.7172
+        },
+        {
+          "false_alarms": 0.0927,
+          "found": 0.7386
+        },
+        {
+          "false_alarms": 0.1032,
+          "found": 0.7627
+        },
+        {
+          "false_alarms": 0.1161,
+          "found": 0.7788
+        },
+        {
+          "false_alarms": 0.1319,
+          "found": 0.7962
+        },
+        {
+          "false_alarms": 0.1468,
+          "found": 0.8137
+        },
+        {
+          "false_alarms": 0.1591,
+          "found": 0.8338
+        },
+        {
+          "false_alarms": 0.1737,
+          "found": 0.8485
+        },
+        {
+          "false_alarms": 0.1901,
+          "found": 0.8579
+        },
+        {
+          "false_alarms": 0.2087,
+          "found": 0.8686
+        },
+        {
+          "false_alarms": 0.2222,
+          "found": 0.882
+        },
+        {
+          "false_alarms": 0.2373,
+          "found": 0.8941
+        },
+        {
+          "false_alarms": 0.2532,
+          "found": 0.9021
+        },
+        {
+          "false_alarms": 0.2698,
+          "found": 0.9088
+        },
+        {
+          "false_alarms": 0.2864,
+          "found": 0.9155
+        },
+        {
+          "false_alarms": 0.3056,
+          "found": 0.9209
+        },
+        {
+          "false_alarms": 0.3204,
+          "found": 0.9236
+        },
+        {
+          "false_alarms": 0.3384,
+          "found": 0.933
+        },
+        {
+          "false_alarms": 0.3558,
+          "found": 0.937
+        },
+        {
+          "false_alarms": 0.3714,
+          "found": 0.9424
+        },
+        {
+          "false_alarms": 0.3901,
+          "found": 0.9437
+        },
+        {
+          "false_alarms": 0.4156,
+          "found": 0.9477
+        },
+        {
+          "false_alarms": 0.4471,
+          "found": 0.9584
+        },
+        {
+          "false_alarms": 0.4732,
+          "found": 0.9651
+        },
+        {
+          "false_alarms": 0.5105,
+          "found": 0.9732
+        },
+        {
+          "false_alarms": 0.5415,
+          "found": 0.9772
+        },
+        {
+          "false_alarms": 0.5735,
+          "found": 0.9812
+        },
+        {
+          "false_alarms": 0.6043,
+          "found": 0.9853
+        },
+        {
+          "false_alarms": 0.6468,
+          "found": 0.9853
+        },
+        {
+          "false_alarms": 0.6871,
+          "found": 0.9853
+        },
+        {
+          "false_alarms": 0.7718,
+          "found": 0.992
+        },
+        {
+          "false_alarms": 0.8659,
+          "found": 0.996
+        },
+        {
+          "false_alarms": 1.0,
+          "found": 1.0
+        }
+      ],
+      "neural_network": {
+        "test": {
+          "roc_auc": 0.905,
+          "average_precision": 0.606,
+          "accuracy": 0.834,
+          "precision": 0.37,
+          "recall": 0.82,
+          "specificity": 0.836,
+          "f1": 0.51,
+          "brier": 0.061,
+          "confusion": [
+            5311,
+            1043,
+            134,
+            612
+          ]
+        },
+        "loss": [
+          0.5101,
+          0.3043,
+          0.2473,
+          0.2329,
+          0.2273,
+          0.2238,
+          0.2217,
+          0.2202,
+          0.2189,
+          0.2181,
+          0.2174,
+          0.2167,
+          0.2162,
+          0.2158,
+          0.2152,
+          0.2149,
+          0.2143,
+          0.2141,
+          0.2138
+        ],
+        "weights": 321
+      }
+    },
+    "astigmatism": {
+      "algorithm": "Random forest",
+      "threshold": 0.194,
+      "positives_train": 0.21,
+      "positives_test": 0.24,
+      "cv": {
+        "Baseline (always the most common answer)": {
+          "roc_auc": 0.49,
+          "average_precision": 0.206
+        },
+        "Logistic regression": {
+          "roc_auc": 0.743,
+          "average_precision": 0.437
+        },
+        "Decision tree": {
+          "roc_auc": 0.744,
+          "average_precision": 0.441
+        },
+        "Random forest": {
+          "roc_auc": 0.763,
+          "average_precision": 0.466
+        },
+        "Gradient boosting": {
+          "roc_auc": 0.76,
+          "average_precision": 0.465
+        },
+        "Neural network": {
+          "roc_auc": 0.759,
+          "average_precision": 0.444
+        }
+      },
+      "test": {
+        "roc_auc": 0.742,
+        "average_precision": 0.47,
+        "accuracy": 0.584,
+        "precision": 0.349,
+        "recall": 0.848,
+        "specificity": 0.501,
+        "f1": 0.495,
+        "brier": 0.157,
+        "confusion": [
+          2701,
+          2694,
+          259,
+          1446
+        ]
+      },
+      "test_only_eyesight_and_age": {
+        "roc_auc": 0.738,
+        "average_precision": 0.463,
+        "accuracy": 0.573,
+        "precision": 0.344,
+        "recall": 0.857,
+        "specificity": 0.484,
+        "f1": 0.491,
+        "brier": 0.158,
+        "confusion": [
+          2609,
+          2786,
+          243,
+          1462
+        ]
+      },
+      "baseline_test": {
+        "roc_auc": 0.5,
+        "average_precision": 0.24,
+        "accuracy": 0.76,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "brier": 0.183,
+        "confusion": [
+          5395,
+          0,
+          1705,
+          0
+        ]
+      },
+      "calibration": [
+        {
+          "predicted": 0.066,
+          "actual": 0.064,
+          "eyes": 1980
+        },
+        {
+          "predicted": 0.149,
+          "actual": 0.137,
+          "eyes": 1031
+        },
+        {
+          "predicted": 0.255,
+          "actual": 0.257,
+          "eyes": 1694
+        },
+        {
+          "predicted": 0.349,
+          "actual": 0.332,
+          "eyes": 1173
+        },
+        {
+          "predicted": 0.436,
+          "actual": 0.443,
+          "eyes": 736
+        },
+        {
+          "predicted": 0.547,
+          "actual": 0.524,
+          "eyes": 288
+        },
+        {
+          "predicted": 0.644,
+          "actual": 0.65,
+          "eyes": 120
+        },
+        {
+          "predicted": 0.738,
+          "actual": 0.744,
+          "eyes": 78
+        }
+      ],
+      "importance": [
+        {
+          "feature": "Eyesight of this eye (logMAR)",
+          "importance": 0.1065
+        },
+        {
+          "feature": "Age",
+          "importance": 0.053
+        },
+        {
+          "feature": "Uses distance glasses",
+          "importance": 0.0112
+        },
+        {
+          "feature": "Sex",
+          "importance": 0.0099
+        },
+        {
+          "feature": "Diabetes",
+          "importance": 0.0087
+        },
+        {
+          "feature": "Eyesight of the other eye (logMAR)",
+          "importance": 0.007
+        }
+      ],
+      "roc": [
+        {
+          "false_alarms": 0.0,
+          "found": 0.0
+        },
+        {
+          "false_alarms": 0.0054,
+          "found": 0.0475
+        },
+        {
+          "false_alarms": 0.0122,
+          "found": 0.0839
+        },
+        {
+          "false_alarms": 0.0182,
+          "found": 0.1138
+        },
+        {
+          "false_alarms": 0.0274,
+          "found": 0.1425
+        },
+        {
+          "false_alarms": 0.0373,
+          "found": 0.1689
+        },
+        {
+          "false_alarms": 0.0478,
+          "found": 0.1918
+        },
+        {
+          "false_alarms": 0.0562,
+          "found": 0.2199
+        },
+        {
+          "false_alarms": 0.0641,
+          "found": 0.2416
+        },
+        {
+          "false_alarms": 0.0727,
+          "found": 0.2674
+        },
+        {
+          "false_alarms": 0.084,
+          "found": 0.2909
+        },
+        {
+          "false_alarms": 0.094,
+          "found": 0.3103
+        },
+        {
+          "false_alarms": 0.1025,
+          "found": 0.3355
+        },
+        {
+          "false_alarms": 0.1127,
+          "found": 0.3589
+        },
+        {
+          "false_alarms": 0.1238,
+          "found": 0.3848
+        },
+        {
+          "false_alarms": 0.1366,
+          "found": 0.3988
+        },
+        {
+          "false_alarms": 0.1474,
+          "found": 0.4211
+        },
+        {
+          "false_alarms": 0.1614,
+          "found": 0.4381
+        },
+        {
+          "false_alarms": 0.1722,
+          "found": 0.4575
+        },
+        {
+          "false_alarms": 0.1841,
+          "found": 0.4768
+        },
+        {
+          "false_alarms": 0.1987,
+          "found": 0.5026
+        },
+        {
+          "false_alarms": 0.2109,
+          "found": 0.5243
+        },
+        {
+          "false_alarms": 0.2232,
+          "found": 0.5443
+        },
+        {
+          "false_alarms": 0.2369,
+          "found": 0.5625
+        },
+        {
+          "false_alarms": 0.2487,
+          "found": 0.5783
+        },
+        {
+          "false_alarms": 0.2634,
+          "found": 0.5912
+        },
+        {
+          "false_alarms": 0.2793,
+          "found": 0.6094
+        },
+        {
+          "false_alarms": 0.2932,
+          "found": 0.6317
+        },
+        {
+          "false_alarms": 0.3125,
+          "found": 0.6534
+        },
+        {
+          "false_alarms": 0.3273,
+          "found": 0.6733
+        },
+        {
+          "false_alarms": 0.3451,
+          "found": 0.6921
+        },
+        {
+          "false_alarms": 0.3637,
+          "found": 0.7226
+        },
+        {
+          "false_alarms": 0.3909,
+          "found": 0.7484
+        },
+        {
+          "false_alarms": 0.4224,
+          "found": 0.7801
+        },
+        {
+          "false_alarms": 0.4478,
+          "found": 0.8082
+        },
+        {
+          "false_alarms": 0.476,
+          "found": 0.8311
+        },
+        {
+          "false_alarms": 0.4958,
+          "found": 0.8457
+        },
+        {
+          "false_alarms": 0.5196,
+          "found": 0.8633
+        },
+        {
+          "false_alarms": 0.5538,
+          "found": 0.8956
+        },
+        {
+          "false_alarms": 0.5761,
+          "found": 0.9079
+        },
+        {
+          "false_alarms": 0.6243,
+          "found": 0.9185
+        },
+        {
+          "false_alarms": 0.6684,
+          "found": 0.929
+        },
+        {
+          "false_alarms": 0.7385,
+          "found": 0.9413
+        },
+        {
+          "false_alarms": 0.8945,
+          "found": 0.9771
+        },
+        {
+          "false_alarms": 1.0,
+          "found": 1.0
+        }
+      ],
+      "neural_network": {
+        "test": {
+          "roc_auc": 0.731,
+          "average_precision": 0.44,
+          "accuracy": 0.57,
+          "precision": 0.34,
+          "recall": 0.838,
+          "specificity": 0.485,
+          "f1": 0.484,
+          "brier": 0.161,
+          "confusion": [
+            2618,
+            2777,
+            276,
+            1429
+          ]
+        },
+        "loss": [
+          0.593,
+          0.484,
+          0.463,
+          0.4548,
+          0.4501,
+          0.4472,
+          0.4453,
+          0.4437,
+          0.4429,
+          0.4418,
+          0.4412,
+          0.4409,
+          0.4401,
+          0.4398,
+          0.4397,
+          0.4392,
+          0.4389,
+          0.4386
+        ],
+        "weights": 321
+      }
+    },
+    "power": {
+      "algorithm": "Gradient boosting",
+      "cv": {
+        "Baseline (always the average)": {
+          "mae": 0.615,
+          "rmse": 1.037,
+          "r2": -0.016,
+          "within_0.50": 0.636,
+          "within_1.00": 0.851
+        },
+        "Linear regression (ridge)": {
+          "mae": 0.518,
+          "rmse": 0.9,
+          "r2": 0.235,
+          "within_0.50": 0.671,
+          "within_1.00": 0.887
+        },
+        "Random forest": {
+          "mae": 0.508,
+          "rmse": 0.895,
+          "r2": 0.244,
+          "within_0.50": 0.679,
+          "within_1.00": 0.889
+        },
+        "Gradient boosting": {
+          "mae": 0.497,
+          "rmse": 0.883,
+          "r2": 0.264,
+          "within_0.50": 0.688,
+          "within_1.00": 0.893
+        },
+        "Neural network": {
+          "mae": 0.512,
+          "rmse": 0.895,
+          "r2": 0.242,
+          "within_0.50": 0.671,
+          "within_1.00": 0.888
+        }
+      },
+      "test": {
+        "mae": 0.527,
+        "rmse": 0.917,
+        "r2": 0.234,
+        "within_0.50": 0.652,
+        "within_1.00": 0.871
+      },
+      "baseline_test": {
+        "mae": 0.639,
+        "rmse": 1.048,
+        "r2": -0.001,
+        "within_0.50": 0.615,
+        "within_1.00": 0.831
+      },
+      "range_target": 0.8,
+      "range_covers": 0.79,
+      "range_width_median": 1.22,
+      "by_eyesight": [
+        {
+          "eyesight": "20/20 to 20/25",
+          "eyes": 4668,
+          "mae": 0.39,
+          "range_covers": 0.8
+        },
+        {
+          "eyesight": "20/30 to 20/40",
+          "eyes": 1049,
+          "mae": 0.6,
+          "range_covers": 0.77
+        },
+        {
+          "eyesight": "20/50 or worse",
+          "eyes": 1383,
+          "mae": 0.94,
+          "range_covers": 0.76
+        }
+      ],
+      "short_sighted_blurred_eyes": {
+        "eyes": 1249,
+        "model_mae": 0.75,
+        "blur_formula_mae": 0.73
+      },
+      "importance": [
+        {
+          "feature": "Eyesight of this eye (logMAR)",
+          "importance": 0.1181
+        },
+        {
+          "feature": "Age",
+          "importance": 0.0756
+        },
+        {
+          "feature": "Eyesight of the other eye (logMAR)",
+          "importance": 0.0543
+        },
+        {
+          "feature": "Uses distance glasses",
+          "importance": 0.0181
+        },
+        {
+          "feature": "Sex",
+          "importance": 0.015
+        },
+        {
+          "feature": "Diabetes",
+          "importance": 0.0142
+        }
+      ]
+    }
+  },
+  "child": {
+    "algorithm": "Random forest",
+    "threshold": 0.386,
+    "children": 618,
+    "became_myopic": 81,
+    "train": 494,
+    "test_children": 124,
+    "cv": {
+      "Baseline (always the most common answer)": {
+        "roc_auc": 0.507,
+        "average_precision": 0.138
+      },
+      "Logistic regression": {
+        "roc_auc": 0.643,
+        "average_precision": 0.207
+      },
+      "Decision tree": {
+        "roc_auc": 0.639,
+        "average_precision": 0.28
+      },
+      "Random forest": {
+        "roc_auc": 0.673,
+        "average_precision": 0.29
+      }
+    },
+    "test": {
+      "roc_auc": 0.642,
+      "average_precision": 0.187,
+      "accuracy": 0.395,
+      "precision": 0.169,
+      "recall": 0.938,
+      "specificity": 0.315,
+      "f1": 0.286,
+      "brier": 0.213,
+      "confusion": [
+        34,
+        74,
+        1,
+        15
+      ]
+    },
+    "baseline_test": {
+      "roc_auc": 0.5,
+      "average_precision": 0.129,
+      "accuracy": 0.871,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "brier": 0.112,
+      "confusion": [
+        108,
+        0,
+        16,
+        0
+      ]
+    },
+    "test_auc_95ci": [
+      0.51,
+      0.77
+    ],
+    "rate_high": 0.173,
+    "rate_low": 0.064,
+    "cv_auc_with_clinic_refraction": 0.876,
+    "roc": [
+      {
+        "false_alarms": 0.0,
+        "found": 0.0
+      },
+      {
+        "false_alarms": 0.0093,
+        "found": 0.0
+      },
+      {
+        "false_alarms": 0.0463,
+        "found": 0.0
+      },
+      {
+        "false_alarms": 0.0463,
+        "found": 0.0625
+      },
+      {
+        "false_alarms": 0.0833,
+        "found": 0.0625
+      },
+      {
+        "false_alarms": 0.0833,
+        "found": 0.1875
+      },
+      {
+        "false_alarms": 0.1667,
+        "found": 0.1875
+      },
+      {
+        "false_alarms": 0.1667,
+        "found": 0.25
+      },
+      {
+        "false_alarms": 0.2222,
+        "found": 0.25
+      },
+      {
+        "false_alarms": 0.2222,
+        "found": 0.3125
+      },
+      {
+        "false_alarms": 0.25,
+        "found": 0.3125
+      },
+      {
+        "false_alarms": 0.25,
+        "found": 0.375
+      },
+      {
+        "false_alarms": 0.2685,
+        "found": 0.375
+      },
+      {
+        "false_alarms": 0.2685,
+        "found": 0.4375
+      },
+      {
+        "false_alarms": 0.2963,
+        "found": 0.4375
+      },
+      {
+        "false_alarms": 0.2963,
+        "found": 0.5
+      },
+      {
+        "false_alarms": 0.3241,
+        "found": 0.5
+      },
+      {
+        "false_alarms": 0.3241,
+        "found": 0.5625
+      },
+      {
+        "false_alarms": 0.3426,
+        "found": 0.5625
+      },
+      {
+        "false_alarms": 0.3426,
+        "found": 0.625
+      },
+      {
+        "false_alarms": 0.3611,
+        "found": 0.625
+      },
+      {
+        "false_alarms": 0.3611,
+        "found": 0.6875
+      },
+      {
+        "false_alarms": 0.5648,
+        "found": 0.6875
+      },
+      {
+        "false_alarms": 0.5648,
+        "found": 0.75
+      },
+      {
+        "false_alarms": 0.5741,
+        "found": 0.75
+      },
+      {
+        "false_alarms": 0.5741,
+        "found": 0.8125
+      },
+      {
+        "false_alarms": 0.6019,
+        "found": 0.8125
+      },
+      {
+        "false_alarms": 0.6019,
+        "found": 0.875
+      },
+      {
+        "false_alarms": 0.6852,
+        "found": 0.875
+      },
+      {
+        "false_alarms": 0.6852,
+        "found": 0.9375
+      },
+      {
+        "false_alarms": 0.8611,
+        "found": 0.9375
+      },
+      {
+        "false_alarms": 0.8611,
+        "found": 1.0
+      },
+      {
+        "false_alarms": 1.0,
+        "found": 1.0
+      }
+    ],
+    "by_parents": [
+      {
+        "parents": 0,
+        "children": 152,
+        "rate": 0.033
+      },
+      {
+        "parents": 1,
+        "children": 311,
+        "rate": 0.132
+      },
+      {
+        "parents": 2,
+        "children": 155,
+        "rate": 0.226
+      }
+    ],
+    "importance": [
+      {
+        "feature": "Father short-sighted",
+        "importance": 0.154
+      },
+      {
+        "feature": "Sport / outdoor hours",
+        "importance": 0.1148
+      },
+      {
+        "feature": "Mother short-sighted",
+        "importance": 0.1053
+      },
+      {
+        "feature": "Reading hours",
+        "importance": 0.0483
+      },
+      {
+        "feature": "Computer hours",
+        "importance": 0.0408
+      },
+      {
+        "feature": "TV hours",
+        "importance": 0.0234
+      },
+      {
+        "feature": "Study hours",
+        "importance": 0.0195
+      },
+      {
+        "feature": "Age",
+        "importance": 0.0082
+      },
+      {
+        "feature": "Sex",
+        "importance": 0.0066
+      }
+    ]
+  }
+}

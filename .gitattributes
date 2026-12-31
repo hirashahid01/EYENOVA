@@ -1,0 +1,8 @@
+# Keep downloaded data and models byte-for-byte identical (their fingerprints are checked)
+datasets/**       -text
+pretrained/**     -text
+trained_models/** -text
+
+# Scripts need the right line endings for their system
+*.bat text eol=crlf
+*.sh  text eol=lf

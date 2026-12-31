@@ -1,0 +1,37 @@
+[server]
+headless = true
+runOnSave = false
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# "viewer" shows visitors a short ⋮ menu (print, record).
+toolbarMode = "viewer"
+
+# EyeNova AI theme: Obsidian Pearl Elite (dark), mirrored as CSS variables in components/theme.py.
+# It is set as the one site theme on purpose. If [theme.light] and [theme.dark] were both defined, Streamlit would
+# follow each visitor's Windows setting instead. To bring back the light look (Silver Champagne), set base = "light"
+# and use the light colours listed in components/theme.py.
+# Eye-test stimuli always stay on a plain white screen with black symbols.
+[theme]
+base = "dark"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap"
+baseRadius = "14px"
+buttonRadius = "12px"
+showSidebarBorder = false
+primaryColor = "#6FB3B6"
+backgroundColor = "#0E1013"
+secondaryBackgroundColor = "#1A1D22"
+textColor = "#E9E6DF"
+linkColor = "#9FCFD1"
+borderColor = "#2C323A"
+blueColor = "#8CC3C5"
+blueBackgroundColor = "#17262A"
+blueTextColor = "#DCEDEE"
+
+[theme.sidebar]
+backgroundColor = "#121519"
+secondaryBackgroundColor = "#1A1D22"

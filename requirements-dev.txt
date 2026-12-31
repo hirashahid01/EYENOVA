@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8.0
+rdata>=1.1   # reads the Orinda myopia data when training

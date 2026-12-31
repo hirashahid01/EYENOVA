@@ -1,0 +1,84 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "EyeNova: 1. Setup (first time only)",
+      "type": "shell",
+      "windows": {
+        "command": "py -3.12 -m venv .venv; .\\.venv\\Scripts\\python.exe -m pip install --upgrade pip; .\\.venv\\Scripts\\python.exe -m pip install -r requirements-dev.txt"
+      },
+      "osx": {
+        "command": "python3 -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -r requirements-dev.txt"
+      },
+      "linux": {
+        "command": "python3 -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -r requirements-dev.txt"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "EyeNova: 2. Run app",
+      "type": "shell",
+      "windows": {
+        "command": "& '.\\Start EyeNova AI.bat'"
+      },
+      "osx": {
+        "command": ".venv/bin/python -m streamlit run app.py"
+      },
+      "linux": {
+        "command": ".venv/bin/python -m streamlit run app.py"
+      },
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "EyeNova: 3. Run tests",
+      "type": "shell",
+      "windows": {
+        "command": ".\\.venv\\Scripts\\python.exe -m pytest -q"
+      },
+      "osx": {
+        "command": ".venv/bin/python -m pytest -q"
+      },
+      "linux": {
+        "command": ".venv/bin/python -m pytest -q"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "EyeNova: 4. Check every function and camera",
+      "type": "shell",
+      "windows": {
+        "command": ".\\.venv\\Scripts\\python.exe scripts/system_check.py --camera"
+      },
+      "osx": {
+        "command": ".venv/bin/python scripts/system_check.py --camera"
+      },
+      "linux": {
+        "command": ".venv/bin/python scripts/system_check.py --camera"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "EyeNova: 5. Download datasets and train models",
+      "type": "shell",
+      "windows": {
+        "command": ".\\.venv\\Scripts\\python.exe scripts/download_datasets.py; .\\.venv\\Scripts\\python.exe scripts/train_models.py"
+      },
+      "osx": {
+        "command": ".venv/bin/python scripts/download_datasets.py && .venv/bin/python scripts/train_models.py"
+      },
+      "linux": {
+        "command": ".venv/bin/python scripts/download_datasets.py && .venv/bin/python scripts/train_models.py"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

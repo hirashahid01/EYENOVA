@@ -1,0 +1,14 @@
+# Run:  docker compose up -d   →  http://localhost:8501
+# Put a reverse proxy with HTTPS (e.g. Caddy, nginx) in front before exposing it to the internet.
+services:
+  eyenova:
+    build: .
+    image: eyenova-ai:latest
+    restart: unless-stopped
+    ports:
+      - "8501:8501"
+    env_file: .env
+    volumes:
+      - eyenova-data:/data
+volumes:
+  eyenova-data:

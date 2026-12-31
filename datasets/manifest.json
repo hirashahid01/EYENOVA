@@ -1,0 +1,62 @@
+{
+  "datasets/nhanes/VIX_D.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/VIX_D.xpt",
+    "bytes": 3191600,
+    "sha256": "2930f0c81380e2319f15ee6902fdecb61d2bb0277805bd4ee1b6e807cdfdbe25"
+  },
+  "datasets/nhanes/DEMO_D.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt",
+    "bytes": 3566560,
+    "sha256": "bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af"
+  },
+  "datasets/nhanes/VIQ_D.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/VIQ_D.xpt",
+    "bytes": 1049760,
+    "sha256": "14fe944f202f5e4577d2e418cd081cace63dcdc6a37308103fa02a134a2467d5"
+  },
+  "datasets/nhanes/DIQ_D.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DIQ_D.xpt",
+    "bytes": 2834560,
+    "sha256": "ac81ed56d09aadbe12df39c6991d9f4d9cfa04211aee4d103d38c981390b826e"
+  },
+  "datasets/nhanes/VIX_E.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/VIX_E.xpt",
+    "bytes": 3162880,
+    "sha256": "7f36aa7606cc4ecb7e7dacb57ceaf362c47ceb4b625d614a4264a491876aef1d"
+  },
+  "datasets/nhanes/DEMO_E.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.xpt",
+    "bytes": 3498080,
+    "sha256": "02b8e97703d04bc99769c751881bece51ac9ba68cf18a2992a45d3bdfb856147"
+  },
+  "datasets/nhanes/VIQ_E.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/VIQ_E.xpt",
+    "bytes": 1036240,
+    "sha256": "da1d6b7edf96a1c1f33699f715de21c9d96c05a47de6ef123317ca9b205aaabb"
+  },
+  "datasets/nhanes/DIQ_E.xpt": {
+    "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.xpt",
+    "bytes": 2789600,
+    "sha256": "fb4d698fbec26bc8a09b2cd0f3019f815114742dd2c37ccac1aaf5e0123394c5"
+  },
+  "datasets/myopia/myopia.rda": {
+    "url": "https://raw.githubusercontent.com/cran/aplore3/master/data/myopia.rda",
+    "bytes": 11044,
+    "sha256": "dbe24fa224c404938007814ad181d5e0561800e8f325aefebe55d48ca644d4bc"
+  },
+  "pretrained/face_detection_yunet_2023mar.onnx": {
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/face_detection_yunet/face_detection_yunet_2023mar.onnx",
+    "bytes": 232589,
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  },
+  "pretrained/minilm/model_quantized.onnx": {
+    "url": "https://huggingface.co/Xenova/all-MiniLM-L6-v2/resolve/main/onnx/model_quantized.onnx",
+    "bytes": 22972370,
+    "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+  },
+  "pretrained/minilm/tokenizer.json": {
+    "url": "https://huggingface.co/Xenova/all-MiniLM-L6-v2/resolve/main/tokenizer.json",
+    "bytes": 711661,
+    "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  }
+}
