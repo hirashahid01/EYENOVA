@@ -6,8 +6,10 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false   # one Python version failing must not hide the result of the others
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        # scikit-learn 1.10.0 (needed by trained_models/) requires Python 3.12 or newer
+        python-version: ["3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -15,7 +17,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
           cache: pip
       - run: pip install -r requirements-dev.txt
-      - run: python -m compileall -q app.py app_pages components config database models utils
+      - run: python -m compileall -q app.py ai app_pages components config database models scripts utils
       - run: python -m pytest -q
   docker:
     runs-on: ubuntu-latest

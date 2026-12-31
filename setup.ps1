@@ -5,7 +5,7 @@ Set-Location $PSScriptRoot
 
 Write-Host "Creating virtual environment (.venv)..."
 python -m venv .venv
-if (-not (Test-Path ".\.venv\Scripts\python.exe")) { throw "venv creation failed - is Python 3.10+ on PATH?" }
+if (-not (Test-Path ".\.venv\Scripts\python.exe")) { throw "venv creation failed - is Python 3.12+ on PATH?" }
 
 Write-Host "Installing dependencies..."
 .\.venv\Scripts\python.exe -m pip install --upgrade pip

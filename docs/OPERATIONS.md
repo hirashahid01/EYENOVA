@@ -32,4 +32,4 @@ Set `EYENOVA_SMTP_HOST`, `EYENOVA_SMTP_PORT`, `EYENOVA_SMTP_USER`, `EYENOVA_SMTP
 New contact messages trigger a notification (without the message text).
 
 ## CI
-`.github/workflows/ci.yml` runs the test suite on Python 3.11–3.13 and builds the Docker image on every push.
+`.github/workflows/ci.yml` runs the test suite on Python 3.12 and 3.13 and builds the Docker image on every push.

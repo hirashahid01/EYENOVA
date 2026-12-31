@@ -1,4 +1,4 @@
-# EyeNova AI runtime dependencies (tested: Python 3.14, Windows 10)
+# EyeNova AI runtime dependencies (needs Python 3.12 or newer; tested: Python 3.12, Windows 10)
 streamlit>=1.69,<2.0
 numpy>=2.0
 pandas>=2.2
