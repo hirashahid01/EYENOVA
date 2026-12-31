@@ -108,15 +108,15 @@ if rows:
             st.caption("Visual acuity not tested yet.")
     with ch2, st.container(key="premium_chart_flags", height="stretch"):
         st.markdown("**Findings by flag**")
-        fdf = flag_counts.rename_axis("Flag").reset_index(name="Count")
+        flag_colours = {"Normal": "#2E9E6B", "Borderline": "#E8A23A", "Abnormal": "#C65353", "Inconclusive": "#BFC4CA"}
+        slices = [{"name": k, "value": int(flag_counts[k]), "itemStyle": {"color": c}}
+                  for k, c in flag_colours.items() if flag_counts.get(k)]  # colour belongs to the flag, not to its position
         st.echarts_chart(
             {
                 "tooltip": {"trigger": "item"},
                 "legend": {"bottom": 0},
-                "dataset": {"source": fdf},
-                "series": [{"type": "pie", "radius": ["45%", "70%"], "encode": {"itemName": "Flag", "value": "Count"},
+                "series": [{"type": "pie", "radius": ["45%", "70%"], "data": slices,
                             "label": {"formatter": "{b}: {c}"}}],
-                "color": ["#2E9E6B", "#E8A23A", "#C65353", "#BFC4CA"],
             },
             height=260,
             alt="Donut chart counting screening findings flagged Normal, Borderline, Abnormal or Inconclusive.",
